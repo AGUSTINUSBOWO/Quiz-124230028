@@ -1,0 +1,22 @@
+name: kuis_124230028
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.2.6 
+  #url_launcher digunakan untuk membuka link ke browser 
+  #dan kalo yang angka itu maksudnya versi package, kesannya ngasih perintah "Hai Flutter, tolong tambahkan package url_launcher ke dalam proyek ini. Kamu boleh menggunakan versi 6.2.6 atau versi lain yang lebih baru asalkan masih dalam rumpun versi 6.x.x."
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
